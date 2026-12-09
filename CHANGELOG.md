@@ -4,6 +4,15 @@ Mô tả đầy đủ từng bản nằm ở [trang phát hành](https://github.
 
 ---
 
+## 3.9.1 — Gọi điện không bao giờ bị khoá · Tự bật lại giám sát
+*9/12/2026*
+- Giờ giới nghiêm / giờ học / khoá máy KHÔNG còn chặn ứng dụng gọi điện, Family Link, bàn phím và chính IATOI.
+- IATOI tự bật lại Trợ năng khi bị tắt hoặc vuốt tắt app (cần cấp quyền một lần qua máy tính — gõ /guard để xem cách).
+
+## 3.9.0 — Cổng thiết lập
+*28/11/2026*
+- Chưa bấm KÍCH HOẠT BẢO VỆ thì app chưa khoá, chưa chặn gì — phụ huynh cài đặt thoải mái.
+
 ## 3.8.4 — Bố mẹ tự mở cửa Cài đặt từ xa
 *8/9/2026*
 
